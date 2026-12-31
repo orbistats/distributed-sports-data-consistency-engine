@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+title: Distributed Sports Data Consistency Engine
+message: If you use this software, please cite it.
+authors:
+  - name: Orbistats
+version: 1.0.0
+date-released: 2026-12-31
+url: https://orbistats.com

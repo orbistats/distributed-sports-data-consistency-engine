@@ -1,0 +1,9 @@
+{
+  "info": {"name": "Orbistats customer feed (ping and pull)", "description": "Docs: https://docs.orbistats.com/api-reference/events.html", "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"},
+  "variable": [{"key": "ORBISTATS_BASE_URL", "value": ""}, {"key": "ORBISTATS_API_KEY", "value": ""}],
+  "item": [
+    {"name": "Ping (unauthenticated)", "request": {"method": "GET", "url": "{{ORBISTATS_BASE_URL}}/api/customer/ping"}},
+    {"name": "Pull provider data", "request": {"method": "GET", "header": [{"key": "X-Customer-Key", "value": "{{ORBISTATS_API_KEY}}"}], "url": "{{ORBISTATS_BASE_URL}}/api/customer/provider-data?limit=50&since=0"},
+     "event": [{"listen": "test", "script": {"exec": ["pm.test('status 200', () => pm.response.to.have.status(200));", "pm.test('cursor and messages', () => { const b = pm.response.json(); pm.expect(b).to.have.property('cursor'); pm.expect(b.messages).to.be.an('array'); });"]}}]}
+  ]
+}

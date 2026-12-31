@@ -1,0 +1,143 @@
+{
+  "_notice": "SYNTHETIC EDUCATIONAL DATA. Field names follow the documented envelope; every value is invented.",
+  "ok": true,
+  "cursor": 9000000000008,
+  "messages": [
+    {
+      "id": 9000000000001,
+      "createdAt": "01.01.2030, 12:01:00",
+      "data": {
+        "orbistatsId": "SYN-1",
+        "dataType": "Livescore",
+        "sport": "Football",
+        "name": "Synthetic Home SYN-1 vs Synthetic Away SYN-1",
+        "status": "live",
+        "live": true,
+        "lastUpdate": "01.01.2030, 12:01:00",
+        "score": {
+          "totalHomeScore": 0,
+          "totalAwayScore": 0
+        }
+      }
+    },
+    {
+      "id": 9000000000002,
+      "createdAt": "01.01.2030, 12:02:00",
+      "data": {
+        "orbistatsId": "SYN-2",
+        "dataType": "Livescore",
+        "sport": "Football",
+        "name": "Synthetic Home SYN-2 vs Synthetic Away SYN-2",
+        "status": "live",
+        "live": true,
+        "lastUpdate": "01.01.2030, 12:02:00",
+        "score": {
+          "totalHomeScore": 0,
+          "totalAwayScore": 0
+        }
+      }
+    },
+    {
+      "id": 9000000000003,
+      "createdAt": "01.01.2030, 12:03:00",
+      "data": {
+        "orbistatsId": "SYN-1",
+        "dataType": "Livescore",
+        "sport": "Football",
+        "name": "Synthetic Home SYN-1 vs Synthetic Away SYN-1",
+        "status": "live",
+        "live": true,
+        "lastUpdate": "01.01.2030, 12:03:00",
+        "score": {
+          "totalHomeScore": 1,
+          "totalAwayScore": 0
+        }
+      }
+    },
+    {
+      "id": 9000000000004,
+      "createdAt": "01.01.2030, 12:04:00",
+      "data": {
+        "orbistatsId": "SYN-3",
+        "dataType": "Livescore",
+        "sport": "Football",
+        "name": "Synthetic Home SYN-3 vs Synthetic Away SYN-3",
+        "status": "live",
+        "live": true,
+        "lastUpdate": "01.01.2030, 12:04:00",
+        "score": {
+          "totalHomeScore": 0,
+          "totalAwayScore": 0
+        }
+      }
+    },
+    {
+      "id": 9000000000005,
+      "createdAt": "01.01.2030, 12:05:00",
+      "data": {
+        "orbistatsId": "SYN-2",
+        "dataType": "Livescore",
+        "sport": "Football",
+        "name": "Synthetic Home SYN-2 vs Synthetic Away SYN-2",
+        "status": "live",
+        "live": true,
+        "lastUpdate": "01.01.2030, 12:05:00",
+        "score": {
+          "totalHomeScore": 0,
+          "totalAwayScore": 1
+        }
+      }
+    },
+    {
+      "id": 9000000000006,
+      "createdAt": "01.01.2030, 12:06:00",
+      "data": {
+        "orbistatsId": "SYN-1",
+        "dataType": "Livescore",
+        "sport": "Football",
+        "name": "Synthetic Home SYN-1 vs Synthetic Away SYN-1",
+        "status": "live",
+        "live": true,
+        "lastUpdate": "01.01.2030, 12:06:00",
+        "score": {
+          "totalHomeScore": 2,
+          "totalAwayScore": 0
+        }
+      }
+    },
+    {
+      "id": 9000000000007,
+      "createdAt": "01.01.2030, 12:07:00",
+      "data": {
+        "orbistatsId": "SYN-1",
+        "dataType": "Livescore",
+        "sport": "Football",
+        "name": "Synthetic Home SYN-1 vs Synthetic Away SYN-1",
+        "status": "live",
+        "live": true,
+        "lastUpdate": "01.01.2030, 12:07:00",
+        "score": {
+          "totalHomeScore": 1,
+          "totalAwayScore": 0
+        }
+      }
+    },
+    {
+      "id": 9000000000008,
+      "createdAt": "01.01.2030, 12:08:00",
+      "data": {
+        "orbistatsId": "SYN-3",
+        "dataType": "Livescore",
+        "sport": "Football",
+        "name": "Synthetic Home SYN-3 vs Synthetic Away SYN-3",
+        "status": "live",
+        "live": true,
+        "lastUpdate": "01.01.2030, 12:08:00",
+        "score": {
+          "totalHomeScore": 1,
+          "totalAwayScore": 1
+        }
+      }
+    }
+  ]
+}

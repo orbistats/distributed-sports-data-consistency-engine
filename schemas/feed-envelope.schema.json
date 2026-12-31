@@ -1,0 +1,31 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Partial feed envelope (only fields this project reads; not an official contract)",
+  "type": "object",
+  "required": ["cursor", "messages"],
+  "properties": {
+    "ok": {"type": "boolean"},
+    "cursor": {"type": "integer"},
+    "messages": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "data"],
+        "properties": {
+          "id": {"type": "integer"},
+          "createdAt": {"type": "string"},
+          "data": {
+            "type": "object",
+            "required": ["orbistatsId", "dataType", "lastUpdate"],
+            "properties": {
+              "orbistatsId": {"type": "string", "minLength": 1},
+              "dataType": {"enum": ["Livescore", "InPlay", "PreMatch"]},
+              "lastUpdate": {"type": "string", "pattern": "^\\d{2}\\.\\d{2}\\.\\d{4}, \\d{2}:\\d{2}:\\d{2}$"},
+              "score": {"anyOf": [{"type": "object"}, {"const": ""}]}
+            }
+          }
+        }
+      }
+    }
+  }
+}

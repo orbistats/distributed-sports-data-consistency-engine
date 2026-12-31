@@ -1,0 +1,5 @@
+Repository name: distributed-sports-data-consistency-engine
+Description: Distributed sports data consistency engine in Python: quorum reads/writes, Merkle anti-entropy, session guarantees, outbox and fault-injection tests. Powered by Orbistats.
+Website: https://orbistats.com
+Topics: distributed-systems, data-consistency, eventual-consistency, quorum, merkle-tree, anti-entropy, crdt, idempotency, outbox-pattern, hybrid-logical-clock, python, sqlite, sports-data, sports-api, live-scores, orbistats
+Social preview: assets/social-preview.png
